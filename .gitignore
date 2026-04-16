@@ -1,0 +1,9 @@
+# Exclude compiled Java files
+*.class
+
+# Exclude external libraries (jar files)
+*.jar
+
+# Exclude temporary or IDE-specific files
+.DS_Store
+.vscode/
